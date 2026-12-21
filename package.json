@@ -1,0 +1,52 @@
+{
+  "name": "sharedien-media-connector",
+  "description": "GraFx Media Connector for Sharedien DAM",
+  "version": "0.1.0",
+  "author": {
+    "name": "CHILI publish",
+    "email": "info@chili-publish.com",
+    "url": "https://github.com/chili-publish"
+  },
+  "config": {
+    "connectorName": "Sharedien",
+    "type": "media",
+    "options": {
+      "BASE_URL": null,
+      "TOKEN_URL": "",
+      "USERNAME": "",
+      "PASSWORD": "",
+      "CLIENT_ID": "sharedien-api",
+      "SCOPE": "sharedien-api",
+      "LANGUAGE": "en",
+      "BROWSER_ID": "assets",
+      "DERIVATION_MAP": "",
+      "WIDTH_PROPERTY": "",
+      "HEIGHT_PROPERTY": "",
+      "DEBUG": "",
+      "DEV_PROXY_URL": ""
+    },
+    "mappings": {},
+    "supportedAuth": ["oAuth2ResourceOwnerPassword"],
+    "authenticationConfig": {
+      "oAuth2ResourceOwnerPassword": {
+        "authorizationServerMetadata": {
+          "token_endpoint_auth_methods_supported": ["client_secret_basic"]
+        }
+      }
+    }
+  },
+  "license": "MIT",
+  "main": "out/connector.js",
+  "dependencies": {
+    "typescript": "^5.2.2",
+    "@chili-publish/studio-connectors": "^1.49"
+  },
+  "scripts": {
+    "build": "connector-cli build",
+    "debug": "connector-cli debug",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "devDependencies": {
+    "@chili-publish/connector-cli": "^1"
+  }
+}

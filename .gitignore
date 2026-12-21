@@ -1,0 +1,6 @@
+node_modules/
+out/
+*.tgz
+.env
+*.auth.json
+sharedien-auth-*.json
